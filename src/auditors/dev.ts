@@ -28,7 +28,8 @@ export async function auditDev(urls: string[], level = '21aa'): Promise<PageResu
   const browser = await chromium.launch()
 
   try {
-    const page = await browser.newPage()
+    const context = await browser.newContext()
+    const page = await context.newPage()
 
     for (const url of urls) {
       await page.goto(url, { waitUntil: 'networkidle' })
