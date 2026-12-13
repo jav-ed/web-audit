@@ -52,3 +52,5 @@ Scratch/
 
 .playwright
 .playwright-cli
+.agents/skills/*
+.claude/
